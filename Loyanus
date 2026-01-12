@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loyanus Commercial Brokers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Open Sans', sans-serif;color:#333;}
+    a {text-decoration:none;color:#007a33;}
+    header {background:#0d4d2f;color:white;padding:20px 0;text-align:center;}
+    header nav a {margin:0 15px;font-weight:600;}
+    .hero {background:url('https://source.unsplash.com/1600x600/?coconut,agriculture') center/cover no-repeat;color:white;text-align:center;padding:120px 20px;}
+    .hero h1 {font-size:48px;margin:0 0 20px;}
+    .hero p {font-size:20px;margin:0 0 30px;}
+    .btn {background:#007a33;color:white;padding:12px 30px;border-radius:5px;font-weight:600;}
+    section {padding:60px 20px;max-width:1000px;margin:0 auto;}
+    h2 {color:#0d4d2f;margin-bottom:20px;}
+    ul {list-style:none;padding:0;}
+    ul li {margin:10px 0;font-size:18px;}
+    .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    footer {background:#0d4d2f;color:white;text-align:center;padding:30px 20px;}
+    .contact-info p {margin:5px 0;}
+    iframe {width:100%;height:300px;border:0;border-radius:8px;}
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>Loyanus Commercial Brokers</h1>
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Connecting Global Brands to UAE & GCC Markets</h1>
+  <p>Premium Representation | Product Sourcing | Business Development</p>
+  <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<!-- About Us -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>Loyanus Commercial Brokers is a trusted business partner based in Dubai, UAE, specializing in FMCG representation, food distribution, and niche product sourcing. We help global brands enter and grow in the UAE and GCC markets by connecting them with reliable distributors, retailers, and customers. Our strength lies in combining deep market insight with a personal, solution-oriented approach to achieve sustainable business growth.</p>
+</section>
+
+<!-- Why Choose Us -->
+<section>
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li>🔹 Local Market Expertise: Years of experience navigating UAE’s business landscape and distribution network.</li>
+    <li>🔹 Agile & Flexible: A boutique firm that can adapt quickly and provide customized solutions.</li>
+    <li>🔹 End-to-End Support: From strategy and representation to logistics and follow-up, we are with you at every step.</li>
+    <li>🔹 Trust & Transparency: We focus on long-term partnerships, offering clear communication and reliable service.</li>
+  </ul>
+</section>
+
+<!-- Our Values -->
+<section>
+  <h2>Our Values</h2>
+  <ul>
+    <li>💡 Integrity: We conduct business with honesty and transparency.</li>
+    <li>🌱 Sustainability: We promote eco-friendly products and responsible sourcing.</li>
+    <li>🤝 Collaboration: We believe in building strong, long-term relationships with clients and partners.</li>
+    <li>🚀 Excellence: We are committed to exceeding expectations with every engagement.</li>
+  </ul>
+</section>
+
+<!-- What We Do -->
+<section id="services">
+  <h2>What We Do</h2>
+  <ul>
+    <li>✅ Brand Representation: Acting as a bridge between international manufacturers and local distributors/retailers.</li>
+    <li>✅ Product Sourcing: FMCG products & high-quality agricultural products such as coco peat, coir-pith, bio-substrates.</li>
+    <li>✅ Business Development: Identify growth opportunities, establish partnerships, open new channels for visibility & profitability.</li>
+  </ul>
+</section>
+
+<!-- Vision & Mission -->
+<section>
+  <h2>Vision & Mission</h2>
+  <p><strong>Vision:</strong> To be the preferred commercial brokerage firm in the UAE, trusted by global brands for market entry, growth, and sustainable success.</p>
+  <p><strong>Mission:</strong> To empower businesses by providing market access, quality sourcing solutions, and strategic partnerships that deliver measurable results.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-info">
+    <p>📞 +971-507238993</p>
+    <p>📧 loyanus@outlook.com</p>
+    <p>📍 Dubai, United Arab Emirates</p>
+  </div>
+  <!-- Google Map Embed -->
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.123456789!2d55.123456!3d25.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f...%3A0xabcdef1234567890!2sDubai!5e0!3m2!1sen!2sae!4v1671234567890" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Loyanus Commercial Brokers | Dubai, UAE</p>
+</footer>
+
+</body>
+</html>
